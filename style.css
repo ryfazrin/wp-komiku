@@ -1,0 +1,212 @@
+/*
+Theme Name: Komiku
+Theme URI: https://example.com/komiku
+Author: Nama Anda
+Author URI: https://example.com
+Description: Theme sederhana untuk website komik (Komik + Chapter).
+Version: 1.0
+Text Domain: komiku
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.komiku-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 15px 40px;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.site-header,
+.site-footer {
+    background-color: #111827;
+    color: #f9fafb;
+    padding: 15px 15px;
+}
+
+.site-header-inner,
+.site-footer-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-title a {
+    color: #f9fafb;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.site-nav a {
+    color: #e5e7eb;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.site-nav a:hover {
+    color: #ffffff;
+}
+
+.komik-wrapper,
+.chapter-wrapper {
+    margin-top: 20px;
+}
+
+.komik-title,
+.chapter-title {
+    margin-top: 0;
+}
+
+.komik-meta {
+    display: flex;
+    gap: 20px;
+    margin: 15px 0 20px;
+}
+
+.komik-cover img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #e5e7eb;
+}
+
+.komik-info {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+.komik-info li {
+    margin-bottom: 6px;
+}
+
+.komik-sinopsis,
+.chapter-content {
+    margin-top: 10px;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.chapter-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.chapter-list li {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.chapter-list li a {
+    font-weight: 500;
+}
+
+.chapter-list li span {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.chapter-breadcrumb {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #6b7280;
+}
+
+.chapter-navigation {
+    margin-top: 30px;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 15px;
+}
+
+.chapter-nav-links {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.chapter-nav-links .chapter-back a {
+    font-weight: 500;
+}
+
+.komik-archive-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.komik-archive-item {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.komik-archive-meta {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 9999px;
+    font-size: 11px;
+    border: 1px solid #d1d5db;
+    background-color: #f9fafb;
+}
+
+.badge.ongoing {
+    border-color: #10b981;
+    color: #047857;
+    background-color: #ecfdf5;
+}
+
+.badge.completed {
+    border-color: #3b82f6;
+    color: #1d4ed8;
+    background-color: #eff6ff;
+}
+
+@media (max-width: 640px) {
+    .komik-meta {
+        flex-direction: column;
+    }
+
+    .chapter-nav-links {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .site-header-inner,
+    .site-footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
